@@ -36,8 +36,8 @@ Python · TensorFlow/Keras · Scikit-learn · Streamlit · NumPy · Pandas
 ## How to Run
 
 ```bash
-git clone https://github.com/IsraYaqoob55/hearttt.git
-cd hearttt
+git clone https://github.com/IsraYaqoob55/Heart-Disease-Prediction.git
+cd Heart-Disease-Prediction
 pip install -r requirements.txt
 streamlit run app.py
 ```
